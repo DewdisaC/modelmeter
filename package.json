@@ -1,0 +1,9 @@
+{
+  "name": "modelmeter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio demo that flags oversized AI workloads and shows the monthly saving from a smaller model.",
+  "scripts": {
+    "start": "node backend/server.js"
+  }
+}

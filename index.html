@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ModelMeter — AI spend</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="mark">ModelMeter</p>
+      <h1>Cut the AI bill without cutting the feature.</h1>
+    </div>
+    <p id="api-status" class="status">Checking API…</p>
+  </header>
+  <p class="note">Sample product-team workloads for a 2026 portfolio demo. Not a real company bill.</p>
+
+  <section class="stats" aria-label="Month summary">
+    <article>
+      <p class="label">AI spend this month</p>
+      <p class="figure" id="spend">$0</p>
+    </article>
+    <article>
+      <p class="label">Flagged waste</p>
+      <p class="figure warn" id="waste">$0</p>
+    </article>
+    <article>
+      <p class="label">Estimated energy</p>
+      <p class="figure" id="energy">0 kWh</p>
+    </article>
+    <article>
+      <p class="label">Workloads to review</p>
+      <p class="figure" id="review-count">0</p>
+    </article>
+  </section>
+
+  <main>
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Workloads</h2>
+        <div class="filters" id="filters">
+          <button type="button" class="chip on" data-filter="All">All</button>
+          <button type="button" class="chip" data-filter="Review">Needs review</button>
+          <button type="button" class="chip" data-filter="Fit">Right-sized</button>
+        </div>
+      </div>
+      <div id="rows" class="rows"></div>
+    </section>
+  </main>
+  <p id="toast" class="toast" role="status"></p>
+  <script src="app.js"></script>
+</body>
+</html>
